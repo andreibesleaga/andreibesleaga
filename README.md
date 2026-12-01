@@ -14,6 +14,7 @@
 - **[camara-emergency-demo](https://github.com/andreibesleaga/camara-emergency-demo) (archived/live)** - **CAMARA Telecom Network** (API SDKs unification & Urban Emergency Demo frontend)
 
 ### AI Systems & Integrations, Agentic AI 
+- **[Agentic AI Architectures](https://github.com/andreibesleaga/agentic-ai-architectures)** - **"Agentic AI Architectures" Book Companion Projects** - Multiple TypeScript/Node.js agentic AI software projects for the [Wiley Book, by Andrei N. Besleaga, 2026](https://agenticaiarchitectures.com) (and experimental repos for [Python](https://github.com/andreibesleaga/agentic-ai-python) and [PHP](https://github.com/andreibesleaga/agentic-ai-php) translated projects)
 - **[AgenticSystemCore](https://github.com/andreibesleaga/agentic-system-core)** (live) - **Agentic Web Knowledge** - Open format bridging human knowledge and distributed AI agent memory, turning plain Markdown text notes into a knowledge web to be used in six different ways, by humans and agents together
 - **[Kaiban Distributed](https://github.com/andreibesleaga/kaiban-distributed)** - **Distributed Agentic AI Platform** - one of the first visual distributed Actor-Model Kanban Multi-Agent-System frameworks, with Enterprise Messaging Layer State (Redis/Kafka), and deployed AI agents nodes (TypeScript/Node.js ecosystem)
 - **[GABBE](https://github.com/andreibesleaga/GABBE)** - **Generative Architectural Brain Base Engine - Agentic Software R&D Engineering Kit** (governed development framework with multiple personas team for all languages, coding agents, platforms - neuro-cognitive patterns, skills, templates - based on Software Engineering (A)SDLC & Architecture Best Practices)
@@ -21,7 +22,7 @@
 - **[ghiseu-ai](https://github.com/andreibesleaga/ghiseu-ai) (archived)** - **AI Trainable Chatbot** (GENIE.AI platform backend/UI system, localized & optimized for development on limited consumer hardware, RAG, using OPEA, ArangoDB, vLLM, OpenGovernment)
 - **[awesome-agentic-ai-js](https://github.com/andreibesleaga/awesome-agentic-ai-js)** - **Awesome Agentic AI JS/TS** - Curated list of **Agentic AI** frameworks, libraries, standards, and resources, specifically for **JavaScript/TypeScript** developers
 - **[awesome-ai-php](https://github.com/andreibesleaga/awesome-ai-php)** - **Awesome AI & Agentic AI with PHP** - Curated list of libraries, SDKs, frameworks, software for Artificial Intelligence, LLMs, Machine Learning, Agentic AI, and resources, specifically for **PHP** developers
-- **[Agentic AI Architectures](https://github.com/andreibesleaga/agentic-ai-architectures)** - **"Agentic AI Architectures" Book Companion Projects** - Multiple TypeScript/Node.js agentic AI software projects for the [Wiley Book, by Andrei N. Besleaga, 2026](https://agenticaiarchitectures.com) (and experimental repos for [Python](https://github.com/andreibesleaga/agentic-ai-python) and [PHP](https://github.com/andreibesleaga/agentic-ai-php) translated projects)
+
 
 ### GreenTech, Sustainability, Climate, Emergency
 - **[rfc-sustainability-wellknown](https://github.com/andreibesleaga/rfc-sustainability-wellknown)** - **IETF `sustainability-data` well-known URI**, Internet Draft Proposal
