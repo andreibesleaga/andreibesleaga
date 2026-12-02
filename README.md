@@ -22,6 +22,8 @@
 - **[ghiseu-ai](https://github.com/andreibesleaga/ghiseu-ai) (archived)** - **AI Trainable Chatbot** (GENIE.AI platform backend/UI system, localized & optimized for development on limited consumer hardware, RAG, using OPEA, ArangoDB, vLLM, OpenGovernment)
 - **[awesome-agentic-ai-js](https://github.com/andreibesleaga/awesome-agentic-ai-js)** - **Awesome Agentic AI JS/TS** - Curated list of **Agentic AI** frameworks, libraries, standards, and resources, specifically for **JavaScript/TypeScript** developers
 - **[awesome-ai-php](https://github.com/andreibesleaga/awesome-ai-php)** - **Awesome AI & Agentic AI with PHP** - Curated list of libraries, SDKs, frameworks, software for Artificial Intelligence, LLMs, Machine Learning, Agentic AI, and resources, specifically for **PHP** developers
+- **[WebAIAssist](https://github.com/andreibesleaga/webaiassist)** - **Local AI Browser Extension** - a browser side panel that works with a page's WebMCP tools, with a model that runs in the browser, for any website that supports and defines it
+
 
 
 ### GreenTech, Sustainability, Climate, Emergency
