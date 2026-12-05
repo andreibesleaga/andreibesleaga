@@ -20,12 +20,11 @@
 
 
 ### Live Demos, Systems, Libs, etc.
-- **[AgenticFeeder](https://agenticfeeder.com)** (live) - **Daily AI news** from checked sources, with labelled AI digests
 - **[medicine-finder](https://github.com/andreibesleaga/medicine-finder)** (live/frozen) - **Medicine Brand Finder** (AI-enhanced international medicine finder demo, search APIs, RxNorm)
 - **[ocm-demo](https://github.com/andreibesleaga/ocm-demo) (live/frozen)** - **Open Charge Map AI** (Electric Vehicle Charging Stations Finder Demo, via AI MCP APIs)
 - **[camara-emergency-demo](https://github.com/andreibesleaga/camara-emergency-demo) (live/frozen)** - **CAMARA Telecom Network** (API SDKs unification & Urban Emergency Demo frontend)
 - **[toon-gateway](https://github.com/andreibesleaga/toon-gateway)** (live) - **JSON-TOON Gateway** - sample proxy microservice for **on-the-fly data format transformations**
-- **[zFeeder](https://github.com/andreibesleaga/zfeeder)** (live) - the 2004 PHP RSS aggregator with admin, rebuilt for 2026
+- **[zFeeder](https://github.com/andreibesleaga/zfeeder)** (live) - the 2004 RSS aggregator rebuilt for 2026, with **Live Daily AI news [AgenticFeeder](https://agenticfeeder.com)** from checked sources, with labelled AI digests, trends and forecasts
 - **[a2a-php](https://github.com/andreibesleaga/a2a-php)** - a PHP implementation of the **A2A AI Agent2Agent Protocol** (v0.3)
 - **[kaiban-distributed-examples](https://github.com/andreibesleaga/kaiban-distributed-examples)** - **Multi-Agent AI Systems**, multiple agentic AI systems in Node.js, with Kaiban Distributed
 
