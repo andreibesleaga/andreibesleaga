@@ -10,7 +10,7 @@
 - **[Agentic AI Architectures](https://github.com/andreibesleaga/agentic-ai-architectures)** - **"Agentic AI Architectures" Book Companion Projects** - Multiple TypeScript/Node.js agentic AI software projects for the [Wiley Book, by Andrei N. Besleaga, 2026](https://agenticaiarchitectures.com) (and experimental repos for [Python](https://github.com/andreibesleaga/agentic-ai-python) and [PHP](https://github.com/andreibesleaga/agentic-ai-php) adapted projects)
 - **[awesome-agentic-ai-js](https://github.com/andreibesleaga/awesome-agentic-ai-js)** - **Awesome Agentic AI JS/TS** - Curated list of **Agentic AI** frameworks, libraries, standards, and resources, specifically for **JavaScript/TypeScript** developers
 - **[awesome-ai-php](https://github.com/andreibesleaga/awesome-ai-php)** - **Awesome AI & Agentic AI with PHP** - Curated list of libraries, SDKs, frameworks, software for Artificial Intelligence, LLMs, Machine Learning, Agentic AI, and resources, specifically for **PHP** developers
-
+- 
 - **[AgenticSystemCore](https://github.com/andreibesleaga/agentic-system-core)** (live) - **Agentic Web Knowledge** - Open format bridging human knowledge and distributed AI agent memory, turning plain Markdown text notes into a knowledge web to be used in six different ways, by humans and agents together
 - **[Kaiban Distributed](https://github.com/andreibesleaga/kaiban-distributed)** - **Distributed Agentic AI Platform** - one of the first visual distributed Actor-Model Kanban Multi-Agent-System frameworks, with Enterprise Messaging Layer State (Redis/Kafka), and deployed AI agents nodes (TypeScript/Node.js ecosystem)
 - **[Agentic AI Medical Imaging Helper](https://github.com/andreibesleaga/AgenticMedicalImagingHelper)** - **Medical-image series analysis** (research and education only, not a medical device)
@@ -22,7 +22,7 @@
 
 ### Live Demos, Systems, Libs, etc.
 - **[AgenticFeeder](https://agenticfeeder.com)** (live) - **Daily AI news** from checked sources, with labelled AI digests
-- **[medicine-finder](https://github.com/andreibesleaga/medicine-finder)** (live/frozen) - **Medicine Brand Finder** (AI-enhanced frontend international medicine finder demo, search APIs, RxNorm)
+- **[medicine-finder](https://github.com/andreibesleaga/medicine-finder)** (live/frozen) - **Medicine Brand Finder** (AI-enhanced international medicine finder demo, search APIs, RxNorm)
 - **[ocm-demo](https://github.com/andreibesleaga/ocm-demo) (live/frozen)** - **Open Charge Map AI** (Electric Vehicle Charging Stations Finder Demo, via AI MCP APIs)
 - **[camara-emergency-demo](https://github.com/andreibesleaga/camara-emergency-demo) (live/frozen)** - **CAMARA Telecom Network** (API SDKs unification & Urban Emergency Demo frontend)
 - **[toon-gateway](https://github.com/andreibesleaga/toon-gateway)** (live) - **JSON-TOON Gateway** - sample proxy microservice for **on-the-fly data format transformations**
