@@ -8,7 +8,6 @@
 
 ### AI Systems & Integrations, Agentic AI 
 - **[Agentic AI Architectures](https://github.com/andreibesleaga/agentic-ai-architectures)** - **"Agentic AI Architectures" Book Companion Projects** - Multiple TypeScript/Node.js agentic AI software projects for the [Wiley Book, by Andrei N. Besleaga, 2026](https://agenticaiarchitectures.com) (experimental repos for [Python](https://github.com/andreibesleaga/agentic-ai-python) and [PHP](https://github.com/andreibesleaga/agentic-ai-php) adapted projects)
-###
 - **[AgenticSystemCore](https://github.com/andreibesleaga/agentic-system-core)** (live) - **Agentic Web Knowledge** - Open format bridging human knowledge and distributed AI agent memory, turning plain Markdown text notes into a knowledge web to be used in six different ways, by humans and agents together
 - **[Kaiban Distributed](https://github.com/andreibesleaga/kaiban-distributed)** - **Distributed Agentic AI Platform** - one of the first visual distributed Actor-Model Kanban Multi-Agent-System frameworks, with Enterprise Messaging Layer State (Redis/Kafka), and deployed AI agents nodes (TypeScript/Node.js ecosystem)
 - **[Agentic AI Medical Imaging Helper](https://github.com/andreibesleaga/AgenticMedicalImagingHelper)** - **Medical-image series analysis** (research and education only, not a medical device)
@@ -16,7 +15,6 @@
 - **[WebAIAssist](https://github.com/andreibesleaga/webaiassist)** - **Local AI Browser Extension** - a browser side panel that works with a page's WebMCP tools, with a model that runs in the browser, for any website that supports and defines it
 - **[DirectQL](https://github.com/andreibesleaga/DirectQL)** (frozen) - **Interactive AI Data platform (via GraphQL & SQL)** - for devs, data professionals, and other end-users, local/cloud
 - **[ghiseu-ai](https://github.com/andreibesleaga/ghiseu-ai) (frozen)** - **AI Trainable Chatbot** (GENIE.AI platform backend/UI system, localized & optimized for development on limited consumer hardware, RAG, using OPEA, ArangoDB, vLLM, OpenGovernment)
-###
 - **[awesome-agentic-ai-js](https://github.com/andreibesleaga/awesome-agentic-ai-js)** - **Awesome Agentic AI JS/TS** - Curated list of **Agentic AI** frameworks, libraries, standards, and resources, specifically for **JavaScript/TypeScript** developers
 - **[awesome-ai-php](https://github.com/andreibesleaga/awesome-ai-php)** - **Awesome AI & Agentic AI with PHP** - Curated list of libraries, SDKs, frameworks, software for Artificial Intelligence, LLMs, Machine Learning, Agentic AI, and resources, specifically for **PHP** developers
 
