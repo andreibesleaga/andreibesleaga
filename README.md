@@ -27,7 +27,6 @@
 - **[ocm-demo](https://github.com/andreibesleaga/ocm-demo) (live/frozen)** - **Open Charge Map AI** (Electric Vehicle Charging Stations Finder Demo, via AI MCP APIs)
 - **[camara-emergency-demo](https://github.com/andreibesleaga/camara-emergency-demo) (live/frozen)** - **CAMARA Telecom Network** (API SDKs unification & Urban Emergency Demo frontend)
 - **[toon-gateway](https://github.com/andreibesleaga/toon-gateway)** (live) - **JSON-TOON Gateway** - sample proxy microservice for **on-the-fly data format transformations**
-###
 - **[zFeeder](https://github.com/andreibesleaga/zfeeder)** (live) - the 2004 PHP RSS aggregator with admin, rebuilt for 2026
 - **[a2a-php](https://github.com/andreibesleaga/a2a-php)** - a PHP implementation of the **A2A AI Agent2Agent Protocol** (v0.3)
 - **[kaiban-distributed-examples](https://github.com/andreibesleaga/kaiban-distributed-examples)** - **Multi-Agent AI Systems**, multiple agentic AI systems in Node.js, with Kaiban Distributed
@@ -44,16 +43,13 @@
 - **[ocm-sdk](https://github.com/andreibesleaga/ocm-sdk) (frozen) [oscp-sdk](https://github.com/andreibesleaga/oscp-sdk) (frozen) [ocpi-sdk](https://github.com/andreibesleaga/ocpi-sdk) (frozen)** - Automated OCM,OSCP,OCPI,SDKs & AI MCPs, for CPMS/CSMS, (Node.js/PHP, first EV AI SDKs)
 - **[ocm-api-docs](https://andreibesleaga.github.io/ocm-api-reference/)** - Public API Reference for the OCM (Open Charge Map) API static GitHub Pages site
 - **[awesome-ev-charging](https://github.com/andreibesleaga/awesome-ev-charging)** (contrib) - **Awesome Electric Vehicle Charging** - Contributions to EV-related resources
-###
 - **[mobile-mesh-ews](https://github.com/andreibesleaga/mobile-mesh-ews)** (frozen) - **Climate Early Warning System** product/architecture proposals (**BigQueryAI Decision Brain Implementation**)
 - **[sustainability-loop-eval](https://github.com/andreibesleaga/sustainability-loop-eval) (frozen)** - **Cybernetic Sustainability Loop**, Governed Agentic Systems on a Sustainability Data Plane
-###
 - **[nestjs-mstv](https://github.com/andreibesleaga/nestjs-mstv) (frozen)** - NestJS/Node.js **backend template framework** - multi-protocol and microservice patterns
 - **[cap-gateway](https://github.com/andreibesleaga/cap-gateway) (frozen)** - **Common Alert Protocol** automated translations distributed proxy
 - **[NaturalLanguageAPIBackends](https://github.com/andreibesleaga/NaturalLanguageAPIBackends) (frozen)** - **AI-powered Natural Language Queries** for SQL, REST APIs, GraphQL
 - **[universal-sql-vmm](https://github.com/andreibesleaga/universal-sql-vmm) (frozen)** - **SQL Microservice Gateway** with multi DB adapters and protocols
 - **[EventLogChain](https://github.com/andreibesleaga/EventLogChain) (frozen)** - **Ethereum blockchain events audit logger** with custom "LOGC" ERC20 currency
-###
 - **[Historical](https://github.com/andreibesleaga/old-projects) (frozen)** - pre-GitHub era - **old innovative experiments & contributions**
 - **Code 4 Romania** (contrib) - official websites contribs during COVID crisis: [Ce ma fac](https://github.com/andreibesleaga/ce-ma-fac) (frozen), [Who's Who](https://github.com/andreibesleaga/whos-who) (frozen), [Taskforce React Components](https://github.com/andreibesleaga/taskforce-fe-components) (frozen), [Stiri Oficiale](https://github.com/andreibesleaga/stiri-oficiale) (frozen)
 
