@@ -39,7 +39,7 @@
 - **[awesome-blockchain-greentech](https://github.com/andreibesleaga/awesome-blockchain-greentech)** - **Awesome Blockchain Greentech** - Curated list of **Distributed Ledger Technologies for GreenTech** & **Sustainability-First Consensus** projects - [Environmental Innovative Systems Proposals](https://github.com/andreibesleaga/awesome-blockchain-greentech/blob/main/Innovative%20Projects/README.md)
 
 
-### Other (Electric Vehicle, Climate, Innovative, Framework, Proof-of-Concept, Research, Archive, Historical)
+### Other (Electric Vehicle, Climate, Innovative, Framework, Proof-of-Concept, Research, Humanitarian, Archive, Historical)
 - **[ocm-sdk](https://github.com/andreibesleaga/ocm-sdk) (frozen) [oscp-sdk](https://github.com/andreibesleaga/oscp-sdk) (frozen) [ocpi-sdk](https://github.com/andreibesleaga/ocpi-sdk) (frozen)** - Automated OCM,OSCP,OCPI,SDKs & AI MCPs, for CPMS/CSMS, (Node.js/PHP, first EV AI SDKs)
 - **[ocm-api-docs](https://andreibesleaga.github.io/ocm-api-reference/)** - Public API Reference for the OCM (Open Charge Map) API static GitHub Pages site
 - **[awesome-ev-charging](https://github.com/andreibesleaga/awesome-ev-charging)** (contrib) - **Awesome Electric Vehicle Charging** - Contributions to EV-related resources
