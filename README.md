@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-- A Software Engineer, Systems Architect, Inventor, Author, specializing in Web, AI, Systems - Product & Business Solutions.
+- A Product Software Engineer, Systems Architect, Inventor, Author, specializing in: Web, AI, Systems & Business Solutions.
 - Focus: Open-source, Innovation, GreenTech, Healthcare, Automations, Telecom, Developers, Humanitarian, Research.
 - Technical: Web, Distributed (monoliths, microservices, Node.js/TypeScript/PHP/SQL/NoSQL, etc.), API/SDK/Protocols, Agentic AI.
 
